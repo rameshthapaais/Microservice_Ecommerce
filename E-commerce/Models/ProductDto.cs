@@ -1,0 +1,20 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace E_commerce.Models
+{
+    public class ProductDto
+    {
+        
+        public int ProductId { get; set; }
+        public string Name { get; set; }
+        [Range(1, 1000)]
+        public double Price { get; set; }
+        public string Description { get; set; }
+        public string CategoryName { get; set; }
+        public string? ImageUrl { get; set; }
+
+        [Range(1, 20)]
+        public int Count { get; set; } = 1;
+
+    }
+}

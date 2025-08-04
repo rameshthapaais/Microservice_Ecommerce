@@ -1,0 +1,6 @@
+@Microservices.EmailAPI_HostAddress = http://localhost:5274
+
+GET {{Microservices.EmailAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
