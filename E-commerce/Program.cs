@@ -57,9 +57,9 @@ app.Use(async (context, next) =>
     context.Response.Headers.Append("X-Frame-Options", "DENY");
 
     // Add basic Content Security Policy
-    context.Response.Headers.Append(
-        "Content-Security-Policy",
-        "default-src 'self'; frame-ancestors 'none'");
+    //context.Response.Headers.Append(
+    //    "Content-Security-Policy",
+    //    "default-src 'self'; frame-ancestors 'none'");
 
 
     await next();
